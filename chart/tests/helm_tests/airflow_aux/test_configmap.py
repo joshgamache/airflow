@@ -303,6 +303,10 @@ metadata:
                                 "subdir": "dags",
                                 "tracking_ref": "main",
                                 "refresh_interval": 60,
+                                "sparse_dirs": [
+                                    "dags",
+                                    "includes"
+                                ]
                             },
                         },
                         {
@@ -357,6 +361,7 @@ metadata:
         assert bundle1["kwargs"]["subdir"] == "dags"
         assert bundle1["kwargs"]["tracking_ref"] == "main"
         assert bundle1["kwargs"]["refresh_interval"] == 60
+        assert bundle1["kwargs"]["sparse_dirs"] == ["dags", "includes"]
 
         # Verify bundle2
         bundle2 = next((b for b in bundles if b["name"] == "bundle2"), None)

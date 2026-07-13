@@ -2133,6 +2133,9 @@ dagProcessor:
   #       subdir: "dags"
   #       tracking_ref: "main"
   #       refresh_interval: 60
+  #       sparse_checkout:
+  #         - "dags"
+  #         - "includes"
   #   - name: bundle2
   #     classpath: "airflow.providers.git.bundles.git.GitDagBundle"
   #     kwargs:
